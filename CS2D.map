@@ -1,0 +1,1125 @@
+Archive member included to satisfy reference by file (symbol)
+
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c14.o)
+                              CS2D.o (abs)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c47.o)
+                              CS2D.o (rand)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c48.o)
+                              CS2D.o (srand)
+D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o)
+                              CS2D.o (PadRead)
+D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o)
+                              CS2D.o (VSync)
+D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o) (ResetCallback)
+D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_dma.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (startIntrDMA)
+D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_vb.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o) (Vcount)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e03.o)
+                              CS2D.o (SetDefDrawEnv)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e04.o)
+                              CS2D.o (SetDefDispEnv)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o)
+                              CS2D.o (FntFlush)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p06.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (AddPrim)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p09.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (TermPrim)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p10.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (SetSemiTrans)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p20.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (SetSprt8)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p26.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (SetTile)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p41.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (SetDrawMode)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o)
+                              CS2D.o (LoadImage)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(t00.o)
+                              CS2D.o (ReadTIM)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e00.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (LoadTPage)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e02.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (LoadClut2)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p00.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e00.o) (GetTPage)
+D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p01.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e02.o) (GetClut)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(cmb_00.o)
+                              CS2D.o (RotTransPers4)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(fgo_01.o)
+                              CS2D.o (RotMatrix)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(msc00.o)
+                              CS2D.o (InitGeom)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_07.o)
+                              CS2D.o (TransMatrix)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_08.o)
+                              CS2D.o (ScaleMatrix)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_09.o)
+                              CS2D.o (SetRotMatrix)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_12.o)
+                              CS2D.o (SetTransMatrix)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(patchgte.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgte.a(msc00.o) (_patch_gte)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(reg12.o)
+                              CS2D.o (SetGeomOffset)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(reg13.o)
+                              CS2D.o (SetGeomScreen)
+D:/nolibgs_hello_worlds/psyq/lib\libgte.a(cstbl.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgte.a(fgo_01.o) (rcossin_tbl)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_gks.o)
+                              CS2D.o (SpuGetKeyStatus)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_i.o)
+                              CS2D.o (SpuInit)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_gks.o) (_spu_keystat)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_itc.o)
+                              CS2D.o (SpuIsTransferCompleted)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o) (_spu_memList)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_f.o)
+                              CS2D.o (SpuFree)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_init.o)
+                              CS2D.o (SpuInitMalloc)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_int.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_f.o) (_spu_gcSPU)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_m.o)
+                              CS2D.o (SpuMalloc)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_rmp0.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o) (_spu_rev_startaddr)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sca.o)
+                              CS2D.o (SpuSetCommonAttr)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_si.o)
+                              CS2D.o (SpuSetIRQ)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sk.o)
+                              CS2D.o (SpuSetKey)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_stm.o)
+                              CS2D.o (SpuSetTransferMode)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_stsa.o)
+                              CS2D.o (SpuSetTransferStartAddr)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sva.o)
+                              CS2D.o (SpuSetVoiceAttr)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_svv.o)
+                              CS2D.o (SpuSetVoiceVolume)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_w.o)
+                              CS2D.o (SpuWrite)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(spu.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_stsa.o) (_spu_FsetRXXa)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_dcb.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o) (_SpuDataCallback)
+D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_n2p.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sva.o) (_spu_note2pitch)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a07.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(spu.o) (DeliverEvent)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a08.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o) (OpenEvent)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a11.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_itc.o) (TestEvent)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a12.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o) (EnableEvent)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a22.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o) (PAD_dr)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a23.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (ReturnFromException)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a24.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (ResetEntryInt)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a25.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (HookEntryInt)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a36.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (EnterCriticalSection)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a37.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (ExitCriticalSection)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a91.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o) (ChangeClearPAD)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c114.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (_96_remove)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c68.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgte.a(patchgte.o) (FlushCache)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c73.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o) (GPU_cw)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l10.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o) (ChangeClearRCnt)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o) (PAD_init)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(patch.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o) (_patch_pad)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a18.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o) (InitPAD2)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a19.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o) (StartPAD2)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a21.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o) (PAD_init2)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(chclrpad.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o) (_remove_ChgclrPAD)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l02.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o) (SysEnqIntRP)
+D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l03.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o) (SysDeqIntRP)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(a63.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o) (puts)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c19.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (setjmp)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c27.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (strlen)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c42.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o) (memcpy)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c43.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o) (memset)
+D:/nolibgs_hello_worlds/psyq/lib\libc.a(c63.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o) (printf)
+D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vmode.o)
+                              D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e03.o) (GetVideoMode)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 CS2D.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 CS2D.o
+ .pdr           0x0000000000000000      0x3a0 CS2D.o
+ .text.loadSounds
+                0x0000000000000000       0xa4 CS2D.o
+ .text.createbullet
+                0x0000000000000000        0x8 CS2D.o
+ .text          0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+ .data          0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+ .bss           0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+ .reginfo       0x0000000000000000       0x18 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+ .text          0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .data          0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .bss           0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .reginfo       0x0000000000000000       0x18 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .MIPS.abiflags
+                0x0000000000000000       0x18 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .pdr           0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .ramtext       0x0000000000000000        0xc D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .debug_line    0x0000000000000000       0x4b D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .debug_line_str
+                0x0000000000000000       0x86 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .debug_info    0x0000000000000000       0x24 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .debug_abbrev  0x0000000000000000       0x14 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .debug_aranges
+                0x0000000000000000       0x20 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .debug_str     0x0000000000000000       0x52 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .gnu.attributes
+                0x0000000000000000       0x10 D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+ .text          0x0000000000000000       0x80 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_f.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+loader           0x000000008000f800 0x0000000000000800
+ram              0x0000000080010000 0x00000000001f0000 xrw
+dcache           0x000000001f800000 0x0000000000000400
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD CS2D.o
+LOAD images/DEFAULT_DUST.o
+LOAD images/DUSTTILE.o
+LOAD images/TESTMAP.o
+LOAD images/B.o
+LOAD images/wall.o
+LOAD images/bomb.o
+LOAD sounds/tick.o
+LOAD sounds/bombplant.o
+LOAD sounds/boom.o
+LOAD sounds/bboom.o
+LOAD sounds/terroristW.o
+LOAD sounds/defusing.o
+LOAD sounds/defusedV.o
+LOAD sounds/counterW.o
+LOAD sounds/footstep.o
+LOAD sounds/planted.o
+LOAD sounds/AK.o
+LOAD sounds/reloading1.o
+LOAD sounds/reloading2.o
+LOAD sounds/boop.o
+LOAD sounds/glock.o
+LOAD sounds/knife.o
+LOAD sounds/go.o
+LOAD sounds/alright.o
+LOAD sounds/letsgo.o
+LOAD sounds/lock.o
+LOAD D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+LOAD D:/nolibgs_hello_worlds/thirdparty/nugget/common/syscalls/printf.o
+START GROUP
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libapi.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libc.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libc2.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libcard.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libcomb.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libds.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libetc.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libgpu.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libgs.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libgte.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libgun.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libhmd.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libmath.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libmcrd.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libmcx.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libpad.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libpress.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libsio.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libsnd.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libspu.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libtap.a
+LOAD D:/nolibgs_hello_worlds/psyq/lib\libcd.a
+END GROUP
+                0x00000000800b60a8                __heap_base = __bss_end
+                0x0000000080010000                TLOAD_ADDR = DEFINED (TLOAD_ADDR)?TLOAD_ADDR:0x80010000
+                0x0000000080200000                __ram_top = (ORIGIN (ram) + LENGTH (ram))
+                0x00000000801fff00                __sp = (__ram_top - 0x100)
+                0x000000001f800000                __dcache = ORIGIN (dcache)
+                0x000000001f800400                __dcache_top = (ORIGIN (dcache) + LENGTH (dcache))
+                0x00000000000160a8                __bss_len = (__bss_end - __bss_start)
+                0x000000000000a250                __ftext_len = (__ftext_end - __ftext_start)
+                0x0000000000085db0                __fdata_len = (__fdata_end - __fdata_start)
+                0x0000000080200000                __stack_start = (ORIGIN (ram) + LENGTH (ram))
+
+.PSX_EXE_Header
+                0x000000008000f800      0x800
+                0x000000008000f800        0x1 BYTE 0x50
+                0x000000008000f801        0x1 BYTE 0x53
+                0x000000008000f802        0x1 BYTE 0x2d
+                0x000000008000f803        0x1 BYTE 0x58
+                0x000000008000f804        0x1 BYTE 0x20
+                0x000000008000f805        0x1 BYTE 0x45
+                0x000000008000f806        0x1 BYTE 0x58
+                0x000000008000f807        0x1 BYTE 0x45
+                0x000000008000f808        0x4 LONG 0x0
+                0x000000008000f80c        0x4 LONG 0x0
+                0x000000008000f810        0x4 LONG 0x80010000 ABSOLUTE (_start)
+                0x000000008000f814        0x4 LONG 0x0
+                0x000000008000f818        0x4 LONG 0x80010000 TLOAD_ADDR
+                0x000000008000f81c        0x4 LONG 0x90000 (__ftext_len + __fdata_len)
+                0x000000008000f820        0x4 LONG 0x0
+                0x000000008000f824        0x4 LONG 0x0
+                0x000000008000f828        0x4 LONG 0x0
+                0x000000008000f82c        0x4 LONG 0x0
+                0x000000008000f830        0x4 LONG 0x801fff00 DEFINED (_sp)?ABSOLUTE (_sp):0x801fff00
+                0x000000008000f834        0x4 LONG 0x0
+                0x0000000080010000                . = (. + 0x7c8)
+ *fill*         0x000000008000f838      0x7c8 
+                0x0000000080010000                __ftext_start = ABSOLUTE (.)
+
+.text           0x0000000080010000     0xa250
+ *(.start)
+ .start         0x0000000080010000       0x64 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+                0x0000000080010000                _start
+ *(.init)
+ *(SORT_NONE(.fini))
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ .text.startup.main
+                0x0000000080010064      0x1f4 CS2D.o
+                0x0000000080010064                main
+ *(.text.hot .text.hot.*)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text.changeWeapons.part.0
+                0x0000000080010258      0x3a8 CS2D.o
+ .text.init     0x0000000080010600      0x140 CS2D.o
+                0x0000000080010600                init
+ .text.display  0x0000000080010740       0xb0 CS2D.o
+                0x0000000080010740                display
+ .text.Ran      0x00000000800107f0       0x50 CS2D.o
+                0x00000000800107f0                Ran
+ .text.LoadTexture
+                0x0000000080010840       0x7c CS2D.o
+                0x0000000080010840                LoadTexture
+ .text.loadImages
+                0x00000000800108bc       0x88 CS2D.o
+                0x00000000800108bc                loadImages
+ .text.doImages
+                0x0000000080010944      0x5fc CS2D.o
+                0x0000000080010944                doImages
+ .text.initSnd  0x0000000080010f40       0x58 CS2D.o
+                0x0000000080010f40                initSnd
+ .text.sendVAGtoSPU
+                0x0000000080010f98       0x50 CS2D.o
+                0x0000000080010f98                sendVAGtoSPU
+ .text.setVoiceAttr
+                0x0000000080010fe8       0x6c CS2D.o
+                0x0000000080010fe8                setVoiceAttr
+ .text.setSPUtransfer
+                0x0000000080011054      0x100 CS2D.o
+                0x0000000080011054                setSPUtransfer
+ .text.playSFX  0x0000000080011154       0x54 CS2D.o
+                0x0000000080011154                playSFX
+ .text.sayVoiceLine
+                0x00000000800111a8      0x234 CS2D.o
+                0x00000000800111a8                sayVoiceLine
+ .text.collisionfunc
+                0x00000000800113dc       0x5c CS2D.o
+                0x00000000800113dc                collisionfunc
+ .text.checkStillColiding
+                0x0000000080011438       0xc4 CS2D.o
+                0x0000000080011438                checkStillColiding
+ .text.CheckIfinsite
+                0x00000000800114fc       0x70 CS2D.o
+                0x00000000800114fc                CheckIfinsite
+ .text.directionfunc
+                0x000000008001156c      0x2f4 CS2D.o
+                0x000000008001156c                directionfunc
+ .text.shoot    0x0000000080011860      0x148 CS2D.o
+                0x0000000080011860                shoot
+ .text.reloadSystem
+                0x00000000800119a8      0x1a4 CS2D.o
+                0x00000000800119a8                reloadSystem
+ .text.changeWeapons
+                0x0000000080011b4c       0x48 CS2D.o
+                0x0000000080011b4c                changeWeapons
+ .text.actions  0x0000000080011b94      0x4f8 CS2D.o
+                0x0000000080011b94                actions
+ .text.initWeapons
+                0x000000008001208c       0xb0 CS2D.o
+                0x000000008001208c                initWeapons
+ .text.printsystem
+                0x000000008001213c       0xbc CS2D.o
+                0x000000008001213c                printsystem
+ .text.clocktimer
+                0x00000000800121f8       0xec CS2D.o
+                0x00000000800121f8                clocktimer
+ .text.bombtimer
+                0x00000000800122e4      0x15c CS2D.o
+                0x00000000800122e4                bombtimer
+ .text.RespawnGame
+                0x0000000080012440      0x140 CS2D.o
+                0x0000000080012440                RespawnGame
+ .text          0x0000000080012580       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c14.o)
+                0x0000000080012580                abs
+ .text          0x0000000080012590       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c47.o)
+                0x0000000080012590                rand
+ .text          0x00000000800125a0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c48.o)
+                0x00000000800125a0                srand
+ .text          0x00000000800125b0       0x80 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o)
+                0x00000000800125b0                PadInit
+                0x00000000800125fc                PadRead
+ .text          0x0000000080012630      0x210 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o)
+                0x0000000080012630                VSync
+ .text          0x0000000080012840      0x6c0 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o)
+                0x0000000080012840                ResetCallback
+                0x0000000080012870                InterruptCallback
+                0x00000000800128a0                DMACallback
+                0x00000000800128d0                VSyncCallback
+                0x0000000080012904                VSyncCallbacks
+                0x0000000080012934                StopCallback
+                0x0000000080012964                RestartCallback
+                0x0000000080012994                CheckCallback
+                0x00000000800129a4                GetIntrMask
+                0x00000000800129bc                SetIntrMask
+ .text          0x0000000080012f00      0x2a0 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_dma.o)
+                0x0000000080012f00                startIntrDMA
+ .text          0x00000000800131a0      0x120 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_vb.o)
+                0x00000000800131a0                startIntrVSync
+ .text          0x00000000800132c0       0xc0 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e03.o)
+                0x00000000800132c0                SetDefDrawEnv
+ .text          0x0000000080013380       0x40 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e04.o)
+                0x0000000080013380                SetDefDispEnv
+ .text          0x00000000800133c0      0xa80 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o)
+                0x00000000800133c0                SetDumpFnt
+                0x0000000080013400                FntLoad
+                0x00000000800134a0                FntOpen
+                0x000000008001375c                FntFlush
+                0x0000000080013a78                FntPrint
+ .text          0x0000000080013e40       0x40 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p06.o)
+                0x0000000080013e40                AddPrim
+ .text          0x0000000080013e80       0x20 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p09.o)
+                0x0000000080013e80                TermPrim
+ .text          0x0000000080013ea0       0x30 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p10.o)
+                0x0000000080013ea0                SetSemiTrans
+ .text          0x0000000080013ed0       0x20 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p20.o)
+                0x0000000080013ed0                SetSprt8
+ .text          0x0000000080013ef0       0x20 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p26.o)
+                0x0000000080013ef0                SetTile
+ .text          0x0000000080013f10       0xa0 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p41.o)
+                0x0000000080013f10                SetDrawMode
+ .text          0x0000000080013fb0     0x2f00 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o)
+                0x0000000080013fb0                ResetGraph
+                0x0000000080014124                SetGraphDebug
+                0x0000000080014180                SetGraphQueue
+                0x0000000080014224                GetGraphDebug
+                0x0000000080014234                DrawSyncCallback
+                0x0000000080014294                SetDispMask
+                0x000000008001432c                DrawSync
+                0x00000000800144b0                ClearImage
+                0x0000000080014540                ClearImage2
+                0x00000000800145d8                LoadImage
+                0x0000000080014638                StoreImage
+                0x0000000080014698                MoveImage
+                0x0000000080014750                ClearOTag
+                0x0000000080014818                ClearOTagR
+                0x00000000800148c4                DrawPrim
+                0x0000000080014920                DrawOTag
+                0x0000000080014990                PutDrawEnv
+                0x0000000080014a50                DrawOTagEnv
+                0x0000000080014b28                GetDrawEnv
+                0x0000000080014b5c                PutDispEnv
+                0x0000000080015054                GetDispEnv
+                0x0000000080015088                GetODE
+                0x00000000800150b8                SetDrawArea
+                0x0000000080015138                SetDrawOffset
+                0x0000000080015178                SetDrawEnv
+                0x0000000080016a48                LoadImage2
+                0x0000000080016b34                StoreImage2
+                0x0000000080016c20                MoveImage2
+                0x0000000080016d64                DrawOTag2
+                0x0000000080016e60                _GPU_ResetCallback
+ .text          0x0000000080016eb0      0x190 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(t00.o)
+                0x0000000080016eb0                OpenTIM
+                0x0000000080016ec0                ReadTIM
+ .text          0x0000000080017040       0xf0 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e00.o)
+                0x0000000080017040                LoadTPage
+ .text          0x0000000080017130       0x70 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e02.o)
+                0x0000000080017130                LoadClut2
+ .text          0x00000000800171a0       0x40 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p00.o)
+                0x00000000800171a0                GetTPage
+ .text          0x00000000800171e0       0x20 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p01.o)
+                0x00000000800171e0                GetClut
+ .text          0x0000000080017200       0x80 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(cmb_00.o)
+                0x0000000080017200                RotTransPers4
+ .text          0x0000000080017280      0x290 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(fgo_01.o)
+                0x0000000080017280                RotMatrix
+ .text          0x0000000080017510       0x90 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(msc00.o)
+                0x0000000080017518                InitGeom
+ .text          0x00000000800175a0       0x30 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_07.o)
+                0x00000000800175a0                TransMatrix
+ .text          0x00000000800175d0      0x140 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_08.o)
+                0x00000000800175d0                ScaleMatrix
+ .text          0x0000000080017710       0x30 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_09.o)
+                0x0000000080017710                SetRotMatrix
+ .text          0x0000000080017740       0x20 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_12.o)
+                0x0000000080017740                SetTransMatrix
+ .text          0x0000000080017760       0xe0 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(patchgte.o)
+                0x0000000080017760                _patch_gte
+ .text          0x0000000080017840       0x20 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(reg12.o)
+                0x0000000080017840                SetGeomOffset
+ .text          0x0000000080017860       0x10 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(reg13.o)
+                0x0000000080017860                SetGeomScreen
+ .text          0x0000000080017870       0x90 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_gks.o)
+                0x0000000080017870                SpuGetKeyStatus
+ .text          0x0000000080017900       0x20 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_i.o)
+                0x0000000080017900                SpuInit
+ .text          0x0000000080017920      0x160 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o)
+                0x0000000080017920                _SpuInit
+                0x0000000080017a08                SpuStart
+ .text          0x0000000080017a80       0xb0 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_itc.o)
+                0x0000000080017a80                SpuIsTransferCompleted
+ .text          0x0000000080017b30       0x60 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_init.o)
+                0x0000000080017b30                SpuInitMalloc
+ .text          0x0000000080017b90      0x300 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_int.o)
+                0x0000000080017b90                _spu_gcSPU
+ .text          0x0000000080017e90      0x2d0 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_m.o)
+                0x0000000080017e90                SpuMalloc
+ .text          0x0000000080018160      0x380 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sca.o)
+                0x0000000080018160                SpuSetCommonAttr
+ .text          0x00000000800184e0      0x140 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_si.o)
+                0x00000000800184e0                SpuSetIRQ
+ .text          0x0000000080018620      0x1c0 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sk.o)
+                0x0000000080018620                SpuSetKey
+ .text          0x00000000800187e0       0x30 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_stm.o)
+                0x00000000800187e0                SpuSetTransferMode
+ .text          0x0000000080018810       0x60 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_stsa.o)
+                0x0000000080018810                SpuSetTransferStartAddr
+ .text          0x0000000080018870      0x600 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sva.o)
+                0x0000000080018870                SpuSetVoiceAttr
+ .text          0x0000000080018e70       0x80 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_svv.o)
+                0x0000000080018e70                SpuSetVoiceVolume
+ .text          0x0000000080018ef0       0x60 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_w.o)
+                0x0000000080018ef0                SpuWrite
+ .text          0x0000000080018f50      0xb40 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(spu.o)
+                0x0000000080018f50                _spu_init
+                0x0000000080019390                _spu_FiDMA
+                0x000000008001944c                _spu_Fr_
+                0x00000000800194f4                _spu_t
+                0x0000000080019774                _spu_Fw
+                0x00000000800197f8                _spu_Fr
+                0x000000008001985c                _spu_FsetRXX
+                0x00000000800198a0                _spu_FsetRXXa
+                0x0000000080019944                _spu_FgetRXXa
+                0x0000000080019980                _spu_FsetPCR
+                0x0000000080019a28                _spu_Fw1ts
+ .text          0x0000000080019a90       0x30 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_dcb.o)
+                0x0000000080019a90                _SpuDataCallback
+ .text          0x0000000080019ac0      0x200 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_n2p.o)
+                0x0000000080019ac0                _spu_note2pitch
+                0x0000000080019b90                _spu_pitch2note
+ .text          0x0000000080019cc0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a07.o)
+                0x0000000080019cc0                DeliverEvent
+ .text          0x0000000080019cd0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a08.o)
+                0x0000000080019cd0                OpenEvent
+ .text          0x0000000080019ce0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a11.o)
+                0x0000000080019ce0                TestEvent
+ .text          0x0000000080019cf0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a12.o)
+                0x0000000080019cf0                EnableEvent
+ .text          0x0000000080019d00       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a22.o)
+                0x0000000080019d00                PAD_dr
+ .text          0x0000000080019d10       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a23.o)
+                0x0000000080019d10                ReturnFromException
+ .text          0x0000000080019d20       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a24.o)
+                0x0000000080019d20                ResetEntryInt
+ .text          0x0000000080019d30       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a25.o)
+                0x0000000080019d30                HookEntryInt
+ .text          0x0000000080019d40       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a36.o)
+                0x0000000080019d40                EnterCriticalSection
+ .text          0x0000000080019d50       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a37.o)
+                0x0000000080019d50                ExitCriticalSection
+ .text          0x0000000080019d60       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a91.o)
+                0x0000000080019d60                ChangeClearPAD
+ .text          0x0000000080019d70       0x20 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c114.o)
+                0x0000000080019d78                _96_remove
+ .text          0x0000000080019d90       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c68.o)
+                0x0000000080019d90                FlushCache
+ .text          0x0000000080019da0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c73.o)
+                0x0000000080019da0                GPU_cw
+ .text          0x0000000080019db0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l10.o)
+                0x0000000080019db0                ChangeClearRCnt
+ .text          0x0000000080019dc0      0x290 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o)
+                0x0000000080019dc0                SetInitPadFlag
+                0x0000000080019dcc                ReadInitPadFlag
+                0x0000000080019ddc                PAD_init
+                0x0000000080019e6c                InitPAD
+                0x0000000080019efc                StartPAD
+ .text          0x000000008001a050       0xa0 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(patch.o)
+                0x000000008001a050                EnablePAD
+                0x000000008001a064                DisablePAD
+                0x000000008001a078                _patch_pad
+ .text          0x000000008001a0f0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a18.o)
+                0x000000008001a0f0                InitPAD2
+ .text          0x000000008001a100       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a19.o)
+                0x000000008001a100                StartPAD2
+ .text          0x000000008001a110       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a21.o)
+                0x000000008001a110                PAD_init2
+ .text          0x000000008001a120       0x70 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(chclrpad.o)
+                0x000000008001a120                _remove_ChgclrPAD
+ .text          0x000000008001a190       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l02.o)
+                0x000000008001a190                SysEnqIntRP
+ .text          0x000000008001a1a0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l03.o)
+                0x000000008001a1a0                SysDeqIntRP
+ .text          0x000000008001a1b0       0x20 D:/nolibgs_hello_worlds/psyq/lib\libc.a(a63.o)
+                0x000000008001a1b8                puts
+ .text          0x000000008001a1d0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c19.o)
+                0x000000008001a1d0                setjmp
+ .text          0x000000008001a1e0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c27.o)
+                0x000000008001a1e0                strlen
+ .text          0x000000008001a1f0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c42.o)
+                0x000000008001a1f0                memcpy
+ .text          0x000000008001a200       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c43.o)
+                0x000000008001a200                memset
+ .text          0x000000008001a210       0x10 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c63.o)
+                0x000000008001a210                printf
+ .text          0x000000008001a220       0x30 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vmode.o)
+                0x000000008001a220                SetVideoMode
+                0x000000008001a234                GetVideoMode
+                0x000000008001a250                . = ALIGN (0x10)
+ *(.init)
+                0x000000008001a250                . = ALIGN (0x10)
+ *(.fini)
+                0x000000008001a250                . = ALIGN (0x10)
+                0x000000008001a250                __text_end = .
+                0x000000008001a250                __ftext_end = ABSOLUTE (.)
+                0x000000008001a250                __fdata_start = ABSOLUTE (.)
+
+.rodata         0x000000008001a250    0x7f410
+ *(.rodata .rodata.* .rdata .rdata.* .gnu.linkonce.r.*)
+ .rodata        0x000000008001a250       0x74 CS2D.o
+ .rodata.str1.4
+                0x000000008001a2c4       0x7e CS2D.o
+ *fill*         0x000000008001a342        0x2 
+ .rodata        0x000000008001a344     0x9640 images/DEFAULT_DUST.o
+                0x000000008001a344                _binary_tim_DEFAULT_DUST_tim_start
+                0x0000000080023984                _binary_tim_DEFAULT_DUST_tim_end
+ .rodata        0x0000000080023984      0x620 images/DUSTTILE.o
+                0x0000000080023984                _binary_tim_DUSTTILE_tim_start
+                0x0000000080023fa4                _binary_tim_DUSTTILE_tim_end
+ .rodata        0x0000000080023fa4    0x15240 images/TESTMAP.o
+                0x0000000080023fa4                _binary_tim_TESTMAP_tim_start
+                0x00000000800391e4                _binary_tim_TESTMAP_tim_end
+ .rodata        0x00000000800391e4      0xcc0 images/B.o
+                0x00000000800391e4                _binary_tim_B_tim_start
+                0x0000000080039ea4                _binary_tim_B_tim_end
+ .rodata        0x0000000080039ea4     0x430c images/wall.o
+                0x0000000080039ea4                _binary_tim_wall_tim_start
+                0x000000008003e1b0                _binary_tim_wall_tim_end
+ .rodata        0x000000008003e1b0      0x118 images/bomb.o
+                0x000000008003e1b0                _binary_tim_bomb_tim_start
+                0x000000008003e2c8                _binary_tim_bomb_tim_end
+ .rodata        0x000000008003e2c8      0xca0 sounds/tick.o
+                0x000000008003e2c8                _binary_sounds_tick_vag_start
+                0x000000008003ef68                _binary_sounds_tick_vag_end
+ .rodata        0x000000008003ef68     0x77b0 sounds/bombplant.o
+                0x000000008003ef68                _binary_sounds_bombplant_vag_start
+                0x0000000080046718                _binary_sounds_bombplant_vag_end
+ .rodata        0x0000000080046718      0x5f0 sounds/boom.o
+                0x0000000080046718                _binary_sounds_boom_vag_start
+                0x0000000080046d08                _binary_sounds_boom_vag_end
+ .rodata        0x0000000080046d08    0x11d20 sounds/bboom.o
+                0x0000000080046d08                _binary_sounds_bboom_vag_start
+                0x0000000080058a28                _binary_sounds_bboom_vag_end
+ .rodata        0x0000000080058a28     0x8070 sounds/terroristW.o
+                0x0000000080058a28                _binary_sounds_terroristW_vag_start
+                0x0000000080060a98                _binary_sounds_terroristW_vag_end
+ .rodata        0x0000000080060a98     0x3590 sounds/defusing.o
+                0x0000000080060a98                _binary_sounds_defusing_vag_start
+                0x0000000080064028                _binary_sounds_defusing_vag_end
+ .rodata        0x0000000080064028     0x9ac0 sounds/defusedV.o
+                0x0000000080064028                _binary_sounds_defusedV_vag_start
+                0x000000008006dae8                _binary_sounds_defusedV_vag_end
+ .rodata        0x000000008006dae8     0x2e60 sounds/counterW.o
+                0x000000008006dae8                _binary_sounds_counterW_vag_start
+                0x0000000080070948                _binary_sounds_counterW_vag_end
+ .rodata        0x0000000080070948     0x1bd0 sounds/footstep.o
+                0x0000000080070948                _binary_sounds_footstep_vag_start
+                0x0000000080072518                _binary_sounds_footstep_vag_end
+ .rodata        0x0000000080072518      0xa40 sounds/planted.o
+                0x0000000080072518                _binary_sounds_planted_vag_start
+                0x0000000080072f58                _binary_sounds_planted_vag_end
+ .rodata        0x0000000080072f58     0x3c20 sounds/AK.o
+                0x0000000080072f58                _binary_sounds_AK_vag_start
+                0x0000000080076b78                _binary_sounds_AK_vag_end
+ .rodata        0x0000000080076b78     0x1950 sounds/reloading1.o
+                0x0000000080076b78                _binary_sounds_reloading1_vag_start
+                0x00000000800784c8                _binary_sounds_reloading1_vag_end
+ .rodata        0x00000000800784c8     0x3f00 sounds/reloading2.o
+                0x00000000800784c8                _binary_sounds_reloading2_vag_start
+                0x000000008007c3c8                _binary_sounds_reloading2_vag_end
+ .rodata        0x000000008007c3c8      0x560 sounds/boop.o
+                0x000000008007c3c8                _binary_sounds_boop_vag_start
+                0x000000008007c928                _binary_sounds_boop_vag_end
+ .rodata        0x000000008007c928     0x1dc0 sounds/glock.o
+                0x000000008007c928                _binary_sounds_glock_vag_start
+                0x000000008007e6e8                _binary_sounds_glock_vag_end
+ .rodata        0x000000008007e6e8      0xb60 sounds/knife.o
+                0x000000008007e6e8                _binary_sounds_knife_vag_start
+                0x000000008007f248                _binary_sounds_knife_vag_end
+ .rodata        0x000000008007f248     0x5f50 sounds/go.o
+                0x000000008007f248                _binary_sounds_go_vag_start
+                0x0000000080085198                _binary_sounds_go_vag_end
+ .rodata        0x0000000080085198     0x8850 sounds/alright.o
+                0x0000000080085198                _binary_sounds_alright_vag_start
+                0x000000008008d9e8                _binary_sounds_alright_vag_end
+ .rodata        0x000000008008d9e8     0x56c0 sounds/letsgo.o
+                0x000000008008d9e8                _binary_sounds_letsgo_vag_start
+                0x00000000800930a8                _binary_sounds_letsgo_vag_end
+ .rodata        0x00000000800930a8     0x6100 sounds/lock.o
+                0x00000000800930a8                _binary_sounds_lock_vag_start
+                0x00000000800991a8                _binary_sounds_lock_vag_end
+ .rodata        0x00000000800991a8       0x10 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+ .rdata         0x00000000800991b8       0x10 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o)
+ .rdata         0x00000000800991c8       0x70 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o)
+ .rdata         0x0000000080099238       0x30 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_dma.o)
+ .rdata         0x0000000080099268       0xa0 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o)
+ .rdata         0x0000000080099308      0x220 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o)
+ .rdata         0x0000000080099528       0x30 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(t00.o)
+ .rdata         0x0000000080099558       0x40 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sca.o)
+ .rdata         0x0000000080099598       0x30 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_si.o)
+ .rdata         0x00000000800995c8       0x40 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sva.o)
+ .rdata         0x0000000080099608       0x50 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(spu.o)
+                0x0000000080099660                . = ALIGN (0x10)
+ *fill*         0x0000000080099658        0x8 
+                0x0000000080099660                __preinit_array_start = .
+ *(.preinit_array)
+                0x0000000080099660                __preinit_array_end = .
+                0x0000000080099660                . = ALIGN (0x10)
+                0x0000000080099660                __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+                0x0000000080099660                . = ALIGN (0x10)
+ *crtbegin.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *crtend.o(.ctors)
+                0x0000000080099660                __init_array_end = .
+                0x0000000080099660                . = ALIGN (0x10)
+                0x0000000080099660                __fini_array_start = .
+ *(.fini_array)
+ *(SORT_BY_NAME(.fini_array.*))
+ *crtbegin.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *crtend.o(.dtors)
+                0x0000000080099660                __fini_array_end = .
+                0x0000000080099660                __build_id = .
+ *(.note.gnu.build-id)
+                0x0000000080099660                __build_id_end = .
+
+.rel.dyn        0x0000000080099660        0x0
+ .rel.dyn       0x0000000080099660        0x0 CS2D.o
+
+.rodata1
+ *(.rodata1)
+                0x0000000080099660                __data_start = .
+
+.data           0x0000000080099660     0x69a0
+ *(.a0table)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x0000000080099660      0x370 CS2D.o
+                0x0000000080099660                soundBank2
+                0x0000000080099750                soundBank
+                0x0000000080099840                VertPosplayer
+                0x0000000080099860                ScaleVectorplayer
+                0x0000000080099870                MovVectorplayer
+                0x0000000080099880                testmap
+                0x0000000080099970                block2
+                0x0000000080099980                block1
+                0x0000000080099990                CTSpawn
+                0x00000000800999a0                TSpawn
+                0x00000000800999b0                site
+                0x00000000800999c0                curcoords
+ .data          0x00000000800999d0       0x20 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o)
+                0x00000000800999e0                Hcount
+ .data          0x00000000800999f0     0x1100 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o)
+ .data          0x000000008009aaf0       0x30 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_dma.o)
+ .data          0x000000008009ab20       0x30 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_vb.o)
+                0x000000008009ab40                Vcount
+ .data          0x000000008009ab50      0xb90 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o)
+                0x000000008009ab50                Font
+ .data          0x000000008009b6e0      0x1a0 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o)
+                0x000000008009b72c                GPU_printf
+                0x000000008009b730                GEnv
+                0x000000008009b858                _qin
+                0x000000008009b85c                _qout
+ .data          0x000000008009b880       0x10 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(msc00.o)
+ .data          0x000000008009b890     0x4000 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(cstbl.o)
+                0x000000008009b890                rcossin_tbl
+ .data          0x000000008009f890       0x80 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o)
+                0x000000008009f898                _spu_EVdma
+                0x000000008009f89c                _spu_keystat
+                0x000000008009f8a0                _spu_trans_mode
+                0x000000008009f8a4                _spu_rev_flag
+                0x000000008009f8a8                _spu_rev_reserve_wa
+                0x000000008009f8ac                _spu_rev_offsetaddr
+                0x000000008009f8b0                _spu_rev_attr
+                0x000000008009f8c4                _spu_RQvoice
+                0x000000008009f8c8                _spu_RQmask
+                0x000000008009f8cc                _spu_voice_centerNote
+                0x000000008009f8fc                _spu_env
+                0x000000008009f900                _spu_isCalled
+ .data          0x000000008009f910       0x10 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m.o)
+                0x000000008009f910                _spu_AllocBlockNum
+                0x000000008009f914                _spu_AllocLastNum
+                0x000000008009f918                _spu_memList
+ .data          0x000000008009f920       0x30 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_rmp0.o)
+                0x000000008009f920                _spu_rev_startaddr
+ .data          0x000000008009f950       0x60 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(spu.o)
+                0x000000008009f950                _spu_RXX
+                0x000000008009f968                _spu_tsa
+                0x000000008009f96c                _spu_transMode
+                0x000000008009f970                _spu_addrMode
+                0x000000008009f974                _spu_mem_mode
+                0x000000008009f978                _spu_mem_mode_plus
+                0x000000008009f97c                _spu_mem_mode_unit
+                0x000000008009f980                _spu_mem_mode_unitM
+                0x000000008009f984                _spu_inTransfer
+                0x000000008009f988                _spu_transferCallback
+                0x000000008009f98c                _spu_IRQCallback
+ .data          0x000000008009f9b0      0x120 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_n2p.o)
+ .data          0x000000008009fad0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o)
+ .data          0x000000008009fae0       0x10 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vmode.o)
+ *(.data1)
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0x000000008009faf0       0x38 CS2D.o
+                0x000000008009faf0                numberblock
+                0x000000008009faf4                health
+                0x000000008009faf8                minutes
+                0x000000008009fafc                beepolddelay
+                0x000000008009fb00                beepddelay
+                0x000000008009fb04                timerbomb
+                0x000000008009fb08                bombdelay
+                0x000000008009fb0c                bombcarrier
+                0x000000008009fb10                mainWeapon
+                0x000000008009fb14                subW
+                0x000000008009fb18                plantingbeeps
+                0x000000008009fb1c                curweapon
+                0x000000008009fb20                initW
+                0x000000008009fb24                nextpri
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+ *(.got.plt)
+ *(.got)
+                0x00000000800a0000                . = ALIGN (0x800)
+ *fill*         0x000000008009fb28      0x4d8 
+                0x00000000800a0000                __data_end = .
+                0x00000000800a0000                __fdata_end = .
+                0x00000000800a0000                __bss_start = .
+
+.sbss           0x00000000800a0000    0x160a8
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss          0x00000000800a0000       0xee CS2D.o
+                0x00000000800a0000                oldpad
+                0x00000000800a0004                pad
+                0x00000000800a0008                SELECT
+                0x00000000800a000c                START
+                0x00000000800a0010                TRIGGERR
+                0x00000000800a0014                PADR
+                0x00000000800a0018                TRIGGERL
+                0x00000000800a001c                PADL
+                0x00000000800a0020                OTz
+                0x00000000800a0024                polyflag
+                0x00000000800a0028                polydepth
+                0x00000000800a002c                bbomb
+                0x00000000800a0030                bombb
+                0x00000000800a0034                TESTTT
+                0x00000000800a0038                TEST
+                0x00000000800a003c                DAWAALL
+                0x00000000800a0040                DAWALL
+                0x00000000800a0044                BB
+                0x00000000800a0048                B
+                0x00000000800a004c                TESTMAPPING
+                0x00000000800a0050                TESTMAPP
+                0x00000000800a0054                DUSTT
+                0x00000000800a0058                DEFAULT_DUSTT
+                0x00000000800a005c                RotVectorplayer
+                0x00000000800a0064                polyplayer
+                0x00000000800a0068                collision
+                0x00000000800a006c                RAN
+                0x00000000800a0070                TickBeforeRespawn
+                0x00000000800a0074                GameEnded
+                0x00000000800a0078                voicelineframe
+                0x00000000800a007c                VoiceLine
+                0x00000000800a0080                protection
+                0x00000000800a0084                seconds
+                0x00000000800a0088                timer
+                0x00000000800a008c                insite
+                0x00000000800a008d                defused
+                0x00000000800a008e                hasdefusingkit
+                0x00000000800a0090                defusingtick
+                0x00000000800a0094                defusing
+                0x00000000800a0098                randomSeeder
+                0x00000000800a009c                burstmode
+                0x00000000800a009d                limiterBurstMode
+                0x00000000800a009e                limiterWeapon
+                0x00000000800a00a0                plantingframes
+                0x00000000800a00a4                reloading
+                0x00000000800a00a8                weaponreloading
+                0x00000000800a00ac                reloadframes
+                0x00000000800a00b0                reloadsample
+                0x00000000800a00b4                cooldownweapon
+                0x00000000800a00b8                cooldownsample
+                0x00000000800a00bc                bulletssub
+                0x00000000800a00c0                subammo
+                0x00000000800a00c4                bulletsprimary
+                0x00000000800a00c8                priammo
+                0x00000000800a00cc                basedamage
+                0x00000000800a00d0                team
+                0x00000000800a00d4                bombplanted
+                0x00000000800a00d8                weight
+                0x00000000800a00dc                direction
+                0x00000000800a00e0                curX
+                0x00000000800a00e4                curY
+                0x00000000800a00e8                right
+                0x00000000800a00e9                left
+                0x00000000800a00ea                down
+                0x00000000800a00eb                up
+                0x00000000800a00ec                db
+ *(.scommon)
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ *fill*         0x00000000800a00ee        0x2 
+ .bss           0x00000000800a00f0    0x102d8 CS2D.o
+                0x00000000800a00f0                voiceAttributes
+                0x00000000800a0130                commonAttributes
+                0x00000000800a0158                spu_malloc_rec
+                0x00000000800a0210                PolyMatrixplayer
+                0x00000000800a0230                bomb
+                0x00000000800a0244                wwall
+                0x00000000800a0258                BLOGO
+                0x00000000800a026c                DUST
+                0x00000000800a0280                DEFAULT_DUST
+                0x00000000800a0294                TESTMAP
+                0x00000000800a02a8                primbuff
+                0x00000000800b02a8                ot
+                0x00000000800b02e8                draw
+                0x00000000800b03a0                disp
+ .bss           0x00000000800b03c8       0x14 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o)
+                0x00000000800b03d8                PadIdentifier
+ *fill*         0x00000000800b03dc        0x4 
+ .bss           0x00000000800b03e0     0x4410 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o)
+ .bss           0x00000000800b47f0     0x1850 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o)
+                0x00000000800b4840                _que
+ .bss           0x00000000800b6040       0x10 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(t00.o)
+ .bss           0x00000000800b6050       0x10 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(patchgte.o)
+ .bss           0x00000000800b6060       0x14 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(spu.o)
+                0x00000000800b6060                _spu_RQ
+ *fill*         0x00000000800b6074        0x4 
+ .bss           0x00000000800b6078       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o)
+                0x00000000800b6078                _apiPadPatch
+ .bss           0x00000000800b6088       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(patch.o)
+ .bss           0x00000000800b6098       0x10 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(chclrpad.o)
+ *(COMMON)
+                0x00000000800b60a8                . = ALIGN (0x4)
+                0x00000000800b60a8                __bss_end = .
+                0x00000000800b60a8                __heap_start = __heap_base
+                0x000000008000f800                . = (ADDR (.text) - 0x800)
+                0x000000008000f800                __end = .
+
+/DISCARD/
+ *(.MIPS.abiflags)
+
+/DISCARD/
+ *(.rel.iplt)
+ *(.rela.iplt)
+ *(.rel.plt)
+ *(.rela.plt)
+ *(.plt)
+ *(.iplt)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+OUTPUT(CS2D.elf elf32-littlemips)
+
+.reginfo        0x0000000000000000       0x18
+ .reginfo       0x0000000000000000       0x18 CS2D.o
+
+.mdebug.abi32   0x0000000000000000        0x0
+ .mdebug.abi32  0x0000000000000000        0x0 CS2D.o
+
+.comment        0x0000000000000000       0x12
+ .comment       0x0000000000000000       0x12 CS2D.o
+                                         0x13 (size before relaxing)
+
+.gnu.attributes
+                0x0000000000000000       0x10
+ .gnu.attributes
+                0x0000000000000000       0x10 CS2D.o
+ .gnu.attributes
+                0x0000000000000010       0x10 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+
+.pdr            0x0000000000000000        0x0
+ .pdr           0x0000000000000000        0x0 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+
+.note           0x0000000000000000     0x2684
+ .note          0x0000000000000000       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c14.o)
+ .note          0x0000000000000074       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c47.o)
+ .note          0x00000000000000e8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c48.o)
+ .note          0x000000000000015c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(pad.o)
+ .note          0x00000000000001d0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vsync.o)
+ .note          0x0000000000000244       0x74 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr.o)
+ .note          0x00000000000002b8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_dma.o)
+ .note          0x000000000000032c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(intr_vb.o)
+ .note          0x00000000000003a0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e03.o)
+ .note          0x0000000000000414       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e04.o)
+ .note          0x0000000000000488       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(font.o)
+ .note          0x00000000000004fc       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p06.o)
+ .note          0x0000000000000570       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p09.o)
+ .note          0x00000000000005e4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p10.o)
+ .note          0x0000000000000658       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p20.o)
+ .note          0x00000000000006cc       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p26.o)
+ .note          0x0000000000000740       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p41.o)
+ .note          0x00000000000007b4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(sys.o)
+ .note          0x0000000000000828       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(t00.o)
+ .note          0x000000000000089c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e00.o)
+ .note          0x0000000000000910       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(e02.o)
+ .note          0x0000000000000984       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p00.o)
+ .note          0x00000000000009f8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgpu.a(p01.o)
+ .note          0x0000000000000a6c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(cmb_00.o)
+ .note          0x0000000000000ae0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(fgo_01.o)
+ .note          0x0000000000000b54       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(msc00.o)
+ .note          0x0000000000000bc8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_07.o)
+ .note          0x0000000000000c3c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_08.o)
+ .note          0x0000000000000cb0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_09.o)
+ .note          0x0000000000000d24       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(mtx_12.o)
+ .note          0x0000000000000d98       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(patchgte.o)
+ .note          0x0000000000000e0c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(reg12.o)
+ .note          0x0000000000000e80       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(reg13.o)
+ .note          0x0000000000000ef4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libgte.a(cstbl.o)
+ .note          0x0000000000000f68       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_gks.o)
+ .note          0x0000000000000fdc       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_i.o)
+ .note          0x0000000000001050       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_ini.o)
+ .note          0x00000000000010c4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_itc.o)
+ .note          0x0000000000001138       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m.o)
+ .note          0x00000000000011ac       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_f.o)
+ .note          0x0000000000001220       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_init.o)
+ .note          0x0000000000001294       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_int.o)
+ .note          0x0000000000001308       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_m_m.o)
+ .note          0x000000000000137c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_rmp0.o)
+ .note          0x00000000000013f0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sca.o)
+ .note          0x0000000000001464       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_si.o)
+ .note          0x00000000000014d8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sk.o)
+ .note          0x000000000000154c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_stm.o)
+ .note          0x00000000000015c0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_stsa.o)
+ .note          0x0000000000001634       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_sva.o)
+ .note          0x00000000000016a8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_svv.o)
+ .note          0x000000000000171c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_w.o)
+ .note          0x0000000000001790       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(spu.o)
+ .note          0x0000000000001804       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_dcb.o)
+ .note          0x0000000000001878       0x74 D:/nolibgs_hello_worlds/psyq/lib\libspu.a(s_n2p.o)
+ .note          0x00000000000018ec       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a07.o)
+ .note          0x0000000000001960       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a08.o)
+ .note          0x00000000000019d4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a11.o)
+ .note          0x0000000000001a48       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a12.o)
+ .note          0x0000000000001abc       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a22.o)
+ .note          0x0000000000001b30       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a23.o)
+ .note          0x0000000000001ba4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a24.o)
+ .note          0x0000000000001c18       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a25.o)
+ .note          0x0000000000001c8c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a36.o)
+ .note          0x0000000000001d00       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a37.o)
+ .note          0x0000000000001d74       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a91.o)
+ .note          0x0000000000001de8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c114.o)
+ .note          0x0000000000001e5c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c68.o)
+ .note          0x0000000000001ed0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(c73.o)
+ .note          0x0000000000001f44       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l10.o)
+ .note          0x0000000000001fb8       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(pad.o)
+ .note          0x000000000000202c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(patch.o)
+ .note          0x00000000000020a0       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a18.o)
+ .note          0x0000000000002114       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a19.o)
+ .note          0x0000000000002188       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(a21.o)
+ .note          0x00000000000021fc       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(chclrpad.o)
+ .note          0x0000000000002270       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l02.o)
+ .note          0x00000000000022e4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libapi.a(l03.o)
+ .note          0x0000000000002358       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(a63.o)
+ .note          0x00000000000023cc       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c19.o)
+ .note          0x0000000000002440       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c27.o)
+ .note          0x00000000000024b4       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c42.o)
+ .note          0x0000000000002528       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c43.o)
+ .note          0x000000000000259c       0x74 D:/nolibgs_hello_worlds/psyq/lib\libc.a(c63.o)
+ .note          0x0000000000002610       0x74 D:/nolibgs_hello_worlds/psyq/lib\libetc.a(vmode.o)
+
+.debug_info     0x0000000000000000     0x27d4
+ .debug_info    0x0000000000000000     0x27b0 CS2D.o
+ .debug_info    0x00000000000027b0       0x24 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+
+.debug_abbrev   0x0000000000000000      0x4da
+ .debug_abbrev  0x0000000000000000      0x4c6 CS2D.o
+ .debug_abbrev  0x00000000000004c6       0x14 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+
+.debug_loclists
+                0x0000000000000000      0x47d
+ .debug_loclists
+                0x0000000000000000      0x47d CS2D.o
+
+.debug_aranges  0x0000000000000000      0x120
+ .debug_aranges
+                0x0000000000000000      0x100 CS2D.o
+ .debug_aranges
+                0x0000000000000100       0x20 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+
+.debug_rnglists
+                0x0000000000000000      0x107
+ .debug_rnglists
+                0x0000000000000000      0x107 CS2D.o
+
+.debug_line     0x0000000000000000     0x180b
+ .debug_line    0x0000000000000000     0x17b0 CS2D.o
+ .debug_line    0x00000000000017b0       0x5b D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+
+.debug_str      0x0000000000000000      0xd9c
+ .debug_str     0x0000000000000000      0xd4c CS2D.o
+                                        0xdec (size before relaxing)
+ .debug_str     0x0000000000000d4c       0x50 D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+
+.debug_frame    0x0000000000000000      0x3d8
+ .debug_frame   0x0000000000000000      0x3d8 CS2D.o
+
+.debug_line_str
+                0x0000000000000000       0x3d
+ .debug_line_str
+                0x0000000000000000       0x3d D:/nolibgs_hello_worlds/thirdparty/nugget/common/crt0/crt0.o
+                                         0x7a (size before relaxing)

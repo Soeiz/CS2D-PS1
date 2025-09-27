@@ -1,28 +1,31 @@
-TARGET = CS
+TARGET = CS2D
 
-SRCS = CS.c \
-tim/DEFAULT_DUST.tim \
-tim/DUSTTILE.tim \
-tim/TESTMAP.tim \
-tim/B.tim \
-tim/wall.tim \
-tim/bomb.tim \
-vag/tick.vag \
-vag/bombplant.vag \
-vag/boom.vag \
-vag/bboom.vag \
-vag/terroristW.vag \
-vag/defusing.vag \
-vag/defusedV.vag \
-vag/counterW.vag \
-vag/footstep.vag \
-vag/planted.vag \
-vag/AK.vag \
-vag/reloading1.vag \
-vag/reloading2.vag \
-vag/boop.vag \
-vag/glock.vag \
-vag/knife.vag \
-
+SRCS = CS2D.c \
+images/DEFAULT_DUST.tim \
+images/DUSTTILE.tim \
+images/TESTMAP.tim \
+images/B.tim \
+images/wall.tim \
+images/bomb.tim \
+sounds/tick.vag \
+sounds/bombplant.vag \
+sounds/boom.vag \
+sounds/bboom.vag \
+sounds/terroristW.vag \
+sounds/defusing.vag \
+sounds/defusedV.vag \
+sounds/counterW.vag \
+sounds/footstep.vag \
+sounds/planted.vag \
+sounds/AK.vag \
+sounds/reloading1.vag \
+sounds/reloading2.vag \
+sounds/boop.vag \
+sounds/glock.vag \
+sounds/knife.vag \
+sounds/go.vag \
+sounds/alright.vag \
+sounds/letsgo.vag \
+sounds/lock.vag \
 
 include ../common.mk 
